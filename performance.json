@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-10 07:10:02",
+  "updated_at_utc": "2026-12-10 11:10:01",
   "account_type": "demo (simulated)",
   "starting_balance": 5000.0,
-  "current_balance": 5853.09,
+  "current_balance": 5885.82,
   "peak_balance": 6330.77,
-  "total_return_pct": 17.06,
-  "closed_trades": 75,
-  "wins": 32,
+  "total_return_pct": 17.72,
+  "closed_trades": 76,
+  "wins": 33,
   "losses": 43,
-  "win_rate_pct": 42.7,
+  "win_rate_pct": 43.4,
   "risk_per_trade_pct": 0.9,
   "system_version": "v3.7",
   "config_version": "v3.7.1",
@@ -23,12 +23,12 @@
       "return_pct": -0.15
     },
     "v3.7.1": {
-      "closed_trades": 72,
-      "wins": 31,
+      "closed_trades": 73,
+      "wins": 32,
       "losses": 41,
       "balance_start": 4992.46,
-      "balance_end": 5853.02,
-      "return_pct": 17.24
+      "balance_end": 5885.76,
+      "return_pct": 17.89
     }
   }
 }
